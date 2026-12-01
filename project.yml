@@ -1,0 +1,25 @@
+name: GrockDucQuang
+
+options:
+  bundleIdPrefix: com.grockducquang
+  deploymentTarget:
+    iOS: "16.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1,2"
+
+targets:
+  GrockDucQuang:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.grockducquang.menu
+        PRODUCT_NAME: "GROCK x DUCQUANG"
+        INFOPLIST_KEY_CFBundleDisplayName: "GROCK x DUCQUANG"
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.9"
