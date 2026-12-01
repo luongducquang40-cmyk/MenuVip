@@ -42,7 +42,7 @@ jobs:
       - name: Package unsigned IPA
         run: |
           mkdir -p Payload
-          cp -R build/Build/Products/Release-iphoneos/GrockDucQuang.app Payload/
+          cp -R "build/Build/Products/Release-iphoneos/GROCK x DUCQUANG.app" Payload/
           zip -r GROCK_DUCQUANG_UNSIGNED.ipa Payload
 
       - name: Upload IPA
